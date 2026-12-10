@@ -1,16 +1,25 @@
-## Hi there 👋
+# Bonjour, moi c'est Mohamed Soumah 👋
 
-<!--
-**m-soumah/m-soumah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Étudiant en génie informatique | Développement logiciel | Intelligence artificielle
 
-Here are some ideas to get you started:
+Je suis étudiant en génie informatique, spécialisé en génie logiciel à l'Université Gamal Abdel Nasser de Conakry (UGANC).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Je m'intéresse particulièrement au développement logiciel, aux algorithmes et à l'intelligence artificielle. Je cherche continuellement à améliorer mes compétences et à approfondir mes connaissances dans le domaine informatique.
+
+### À propos de moi
+
+- 🎓 Étudiant en génie informatique à l'UGANC.
+- 💻 Intéressé par le génie logiciel et la conception d'applications.
+- 🤖 Passionné par l'intelligence artificielle et le Machine Learning.
+- 🌱 En apprentissage continu des technologies informatiques.
+- 🎯 Mon objectif : devenir ingénieur logiciel spécialisé dans l'intégration de l'intelligence artificielle.
+
+### Compétences techniques
+
+- **Langages de programmation :** C, C++, Python, JavaScript.
+- **Développement web :** HTML, CSS, Bootstrap.
+- **Autres domaines :** Linux, réseaux informatiques, algorithmique.
+
+### Me contacter
+
+- **GitHub :** [@m-soumah](https://github.com/m-soumah)

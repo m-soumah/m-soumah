@@ -1,4 +1,4 @@
-# Bonjour, moi c'est Mohamed Soumah 👋
+# Salut, moi c'est Mohamed Soumah 👋
 
 ### Étudiant en génie informatique | Développement logiciel | Intelligence artificielle
 
@@ -37,6 +37,6 @@ Je m'intéresse particulièrement au développement logiciel, aux algorithmes et
 
 - 📧 **E-mail :** mohamedssoumah311@gmail.com
 - 💻 **GitHub :** [@m-soumah](https://github.com/m-soumah)
-- 💻 **Téléphone: **+224 627 41 39 21
+-   Téléphone: 224 627 41 39 21
 
 N'hésitez pas à me contacter pour échanger autour du développement logiciel, de l'informatique et de l'intelligence artificielle.

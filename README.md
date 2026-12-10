@@ -33,3 +33,9 @@ Je m'intéresse particulièrement au développement logiciel, aux algorithmes et
 ### Me contacter
 
 - **GitHub :** [@m-soumah](https://github.com/m-soumah)
+- ### 📬 Me contacter
+
+- 📧 **E-mail :** mohamedssoumah311@gmail.com
+- 💻 **GitHub :** [@m-soumah](https://github.com/m-soumah)
+
+N'hésitez pas à me contacter pour échanger autour du développement logiciel, de l'informatique et de l'intelligence artificielle.
